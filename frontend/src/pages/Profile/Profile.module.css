@@ -1,0 +1,192 @@
+.profileContainer{
+
+    width:100%;
+    min-height:70vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#ffffff;
+
+    padding:40px 20px;
+        background:
+    linear-gradient(
+        rgba(0,0,0,0.65),
+        rgba(0,0,0,0.65)
+    ),
+
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1400");
+
+    background-size: cover;
+}
+
+
+.profileCard{
+
+    width:100%;
+    max-width:400px;
+
+    background:rgb(188, 229, 243);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.1);
+
+    text-align:center;
+}
+
+
+.topSection{
+
+    margin-bottom:25px;
+}
+
+
+.avatar{
+
+    width:90px;
+    height:90px;
+
+    border-radius:50%;
+
+    background:#111827;
+
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:36px;
+    font-weight:bold;
+
+    margin:auto;
+    margin-bottom:15px;
+}
+
+
+.topSection h2{
+
+    margin:10px 0;
+
+    font-size:28px;
+
+    color:#111827;
+}
+
+
+.topSection p{
+
+    color:#6b7280;
+
+    font-size:15px;
+}
+
+
+.menuButton{
+
+    width:100%;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    margin-bottom:20px;
+
+    transition:0.3s;
+}
+
+
+.menuButton:hover{
+
+    background:#1d4ed8;
+}
+
+
+.menu{
+
+    display:flex;
+    flex-direction:column;
+
+    gap:15px;
+}
+
+
+.link{
+
+    text-decoration:none;
+}
+
+
+.actionButton{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#f3f4f6;
+
+    color:#111827;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+
+.actionButton:hover{
+
+    background:#dbeafe;
+}
+
+
+.logoutButton{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#ef4444;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+
+.logoutButton:hover{
+
+    background:#dc2626;
+}

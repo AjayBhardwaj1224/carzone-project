@@ -1,0 +1,222 @@
+.loginPage {
+
+    min-height: 92vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.65),
+        rgba(0,0,0,0.65)
+    ),
+
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1400");
+
+    background-size: cover;
+
+    background-position: center;
+
+    padding: 20px;
+}
+
+
+
+/* OVERLAY */
+
+.overlay {
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+
+/* FORM */
+
+.form {
+
+    width: 100%;
+
+    max-width: 450px;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(12px);
+
+    border:
+    1px solid rgba(255,255,255,0.2);
+
+    padding: 40px;
+
+    border-radius: 22px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.3);
+}
+
+
+
+/* TITLE */
+
+.form h1 {
+
+    text-align: center;
+
+    color: white;
+
+    font-size: 38px;
+
+    margin-bottom: 5px;
+}
+
+.subtitle {
+
+    text-align: center;
+
+    color: #d1d5db;
+
+    font-size: 15px;
+
+    margin-bottom: 10px;
+}
+
+
+
+/* INPUTS */
+
+.form input {
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    outline: none;
+
+    border-radius: 12px;
+
+    background:
+    rgba(255,255,255,0.15);
+
+    color: white;
+
+    font-size: 15px;
+}
+
+.form input::placeholder {
+
+    color: #d1d5db;
+}
+
+
+
+/* BUTTON */
+
+.form button {
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.form button:hover {
+
+    background: #1d4ed8;
+
+    transform: translateY(-2px);
+}
+
+
+
+/* ERROR */
+
+.error {
+
+    background: #dc2626;
+
+    color: white;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    font-size: 14px;
+}
+
+
+
+/* REGISTER */
+
+.registerText {
+
+    text-align: center;
+
+    color: white;
+
+    margin-top: 5px;
+}
+
+.registerText a {
+
+    color: #60a5fa;
+
+    margin-left: 8px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+.registerText a:hover {
+
+    text-decoration: underline;
+}
+
+
+
+/* RESPONSIVE */
+
+@media (max-width: 500px) {
+
+    .form {
+
+        padding: 30px 20px;
+    }
+
+    .form h1 {
+
+        font-size: 30px;
+    }
+}

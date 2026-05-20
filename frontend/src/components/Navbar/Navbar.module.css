@@ -1,0 +1,149 @@
+.navbar{
+    width:auto;
+    height: 80px;
+    background:#111;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 40px;
+    position:sticky;
+    top:0;
+    z-index:100;
+    gap:20px;
+}
+.userInfo{
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    margin-right: 15px;
+}
+
+.navLink{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navLink:hover{
+    color: cyan;
+}
+.left{
+    display:flex;
+    align-items:center;
+}
+
+.logo{
+    color:#00a49f;
+    text-decoration:none;
+    font-size:32px;
+    font-weight:700;
+}
+
+.searchContainer{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.searchInput{
+    width:100%;
+    max-width:450px;
+    padding:12px 18px;
+    border:none;
+    outline:none;
+    border-radius:8px;
+    background:#222;
+    color:white;
+    font-size:15px;
+}
+
+.center{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.navLink{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.navLink:hover{
+    color:#00a49f;
+}
+
+.right{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.loginBtn,
+.signupBtn,
+.sellBtn,
+.logoutBtn{
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.loginBtn{
+    background:#222;
+    color:white;
+}
+
+.signupBtn{
+    background:#00a49f;
+    color:white;
+}
+
+.sellBtn{
+    background:#ff9800;
+    color:white;
+    font-weight:600;
+}
+
+.logoutBtn{
+    background:#ff3b3b;
+    color:white;
+}
+
+.loginBtn:hover,
+.signupBtn:hover,
+.sellBtn:hover,
+.logoutBtn:hover{
+    opacity:0.85;
+}
+
+@media(max-width:900px){
+
+    .navbar{
+        flex-direction:column;
+        height:auto;
+        padding:20px;
+    }
+
+    .center{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .right{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .searchContainer{
+        width:100%;
+    }
+
+    .searchInput{
+        max-width:100%;
+    }
+}
